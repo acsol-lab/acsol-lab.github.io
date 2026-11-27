@@ -95,6 +95,19 @@
       "sourcePhoto": "정의진_증명사진.jpg"
     },
     {
+      "name": "송영준",
+      "team": "Emerging Memory",
+      "englishName": "Song, Youngjun",
+      "role": "integrated",
+      "cohort": "2기",
+      "department": "Dept. Electronic Eng.",
+      "email": "abcdudwns@hanyang.ac.kr",
+      "research": "ReRAM",
+      "photo": "/media/student/송영준_증명사진.jpg",
+      "casualPhoto": "/media/student/송영준_일상사진.jpg",
+      "sourcePhoto": "증명사진_송영준.jpg"
+    },
+    {
       "name": "권도현",
       "team": "Perovskite Memory",
       "englishName": "Kwon, Do Hyun",
@@ -106,19 +119,6 @@
       "photo": "/media/student/권도현_증명사진.jpg",
       "casualPhoto": "/media/student/권도현_일상사진__c78da196.jpg",
       "sourcePhoto": "권도현 사진.jpg"
-    },
-    {
-      "name": "송영준",
-      "team": "Perovskite Memory",
-      "englishName": "Song, Youngjun",
-      "role": "integrated",
-      "cohort": "2기",
-      "department": "Dept. Electronic Eng.",
-      "email": "abcdudwns@hanyang.ac.kr",
-      "research": "ReRAM",
-      "photo": "/media/student/송영준_증명사진.jpg",
-      "casualPhoto": "/media/student/송영준_일상사진.jpg",
-      "sourcePhoto": "증명사진_송영준.jpg"
     },
     {
       "name": "신채연",
