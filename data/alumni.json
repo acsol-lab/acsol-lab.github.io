@@ -1,12 +1,36 @@
 {
   "items": [
     {
+      "name": "이창진 (Lee, Changjin)",
+      "degree": "박사",
+      "graduationYear": "2027",
+      "company": "Samsung Electronics",
+      "pastResearch": "GAA",
+      "photo": "/media/KakaoTalk_20261216_140701075.jpg"
+    },
+    {
       "name": "윤기원 (Yoon, Kiwon)",
       "degree": "석사",
-      "graduationYear": "2026",
+      "graduationYear": "2027",
       "company": "SK Hynix",
       "pastResearch": "ALD",
       "photo": "/media/alumni/윤기원_졸업사진.jpg"
+    },
+    {
+      "name": "권도현 (Kwon, Do Hyun)",
+      "degree": "석사",
+      "graduationYear": "2027",
+      "company": "MiCo Ceramics",
+      "pastResearch": "Perovskite RRAM",
+      "photo": "/media/student/권도현_증명사진.jpg"
+    },
+    {
+      "name": "이사원 (Li, Shiyuan)",
+      "degree": "석사",
+      "graduationYear": "2027",
+      "company": "TCL CSOT",
+      "pastResearch": "Energy Harvesting",
+      "photo": "/media/student/이사원_증명사진.jpg"
     },
     {
       "name": "김현제 (Kim, Hyeonje)",
