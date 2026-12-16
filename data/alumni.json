@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "name": "윤기원 (Yoon, Kiwon)",
+      "degree": "석사",
+      "graduationYear": "2026",
+      "company": "SK Hynix",
+      "pastResearch": "ALD",
+      "photo": "/media/student/윤기원_증명사진.jpg"
+    },
+    {
+      "name": "김현제 (Kim, Hyeonje)",
+      "degree": "석사",
+      "graduationYear": "2026",
+      "company": "SK Hynix",
+      "pastResearch": "Ferro / TFT",
+      "photo": "/media/alumni/김현제_졸업사진.jpg"
+    },
+    {
       "name": "김은빈 (Kim, Eunbin)",
       "degree": "석사",
       "graduationYear": "2026",
@@ -74,14 +90,6 @@
       "company": "AICT (반도체기술센터)",
       "pastResearch": "Ferro / ALD",
       "photo": "/media/alumni/김태형_졸업사진.jpg"
-    },
-    {
-      "name": "김현제 (Kim, Hyeonje)",
-      "degree": "석사",
-      "graduationYear": "2026",
-      "company": "AICT (반도체기술센터)",
-      "pastResearch": "Ferro / TFT",
-      "photo": "/media/alumni/김현제_졸업사진.jpg"
     },
     {
       "name": "박현준 (Park, Hyunjun)",
