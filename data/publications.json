@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "year": 2026,
+      "journal": "Submitted to Journal",
+      "title": "Composition-Optimized Polyvinylpyrrolidone–MA2CuCl4 Nanocomposite for Reliable Optoelectronic Synaptic Devices",
+      "authors": "Siyuan Li, Ming Li, Yajuan Zhu, Zichen Jiang, and Jinsub Park",
+      "underReview": true
+    },
+    {
+      "year": 2026,
+      "journal": "Submitted to Journal",
+      "title": "Enhanced Triboelectric Performance of Ball-Type PDMS–BaTiO₃ Composite TENG through Dielectric Polarization Optimization",
+      "authors": "Jiwon Kim, Zichen Jiang Jinsub Park",
+      "underReview": true
+    },
+    {
+      "year": 2026,
+      "journal": "Submitted to Journal",
+      "title": "Moisture-mediated grain-boundary reconfiguration for high-reliability  lead-free Cs₃Bi₂Br₉ neuromorphic memristors",
+      "authors": "Dohyun Kwon, Uijin Jung, Jaehyun Youn, Youngjun Song, Jae Kyeong Kim, Jinsub Park",
+      "underReview": true
+    },
+    {
+      "year": 2026,
+      "journal": "Submitted to Journal",
+      "title": "Environmentally Friendly and Odor-Free Si1−xGex Wet Etchant with Extremely High Etch-Rate Selectivity for Beyond 2-nm Gate-All-Around Nanosheet Field-Effect Transistors",
+      "authors": "Chang-Jin Lee, Ji-Eun Lee, Seung-Jae Lee, Tae-Hun Shim, Jinsub Park, and Jea-Gun Park",
+      "underReview": true
+    },
+    {
+      "year": 2026,
+      "journal": "Submitted to Journal",
+      "title": "Surfactants with Carboxyl Functional Groups Enhancing Diameter, Solid Loading, and Spherical Morphological Transformation of Colloidal Silica Abrasives",
+      "authors": "Min-Uk Jeon, Pil-Su Kim, Man-Hyup Han, Hyun-Sung Koh, Ju-Yeon Kim, Se-Hui Lee, Hye-Min Lee, Jin-Hyung Park, Tea-Hun Shim, Jin-Sub Park, Jea-Gun Park ",
+      "underReview": true
+    },
+    {
       "publishedDate": "2026-10-29",
       "journal": "ACS Applied Materials & Interfaces",
       "title": "Dual-Mode Memristors with Controlled Cluster Dynamics for High-Performance Neuromorphic Computing",
@@ -20,13 +55,6 @@
       "journal": "Submitted to Journal",
       "title": "High-Output Triboelectric Nanogenerator Based on Unidirectional Induced-Current Generation and In-Phase Current Superposition for Low-Frequency Energy Harvesting",
       "authors": "Z. Jiang, M. Han, Jinsub Park*",
-      "underReview": true
-    },
-    {
-      "year": 2026,
-      "journal": "Submitted to Journal",
-      "title": "Enhanced Ferroelectric Performance of P(VDF-TrFE) Composites via MAPbI₃-Mediated Crystallization for Flexible Memory Applications",
-      "authors": "H. Kim, H. Seo, M. Hang, Z. Jinag, Jinsub Park*",
       "underReview": true
     },
     {
