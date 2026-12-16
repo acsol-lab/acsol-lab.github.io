@@ -108,19 +108,6 @@
       "sourcePhoto": "증명사진_송영준.jpg"
     },
     {
-      "name": "권도현",
-      "team": "Perovskite Memory",
-      "englishName": "Kwon, Do Hyun",
-      "role": "master",
-      "cohort": "4기",
-      "department": "Dept. Electronic Eng.",
-      "email": "kdh2375@gmail.com",
-      "research": "Perovskite Memory",
-      "photo": "/media/student/권도현_증명사진.jpg",
-      "casualPhoto": "/media/student/권도현_일상사진__c78da196.jpg",
-      "sourcePhoto": "권도현 사진.jpg"
-    },
-    {
       "name": "신채연",
       "team": "Perovskite Memory",
       "englishName": "Shin, Chaeyeon",
@@ -211,18 +198,6 @@
       "photo": "/media/student/강자신_증명사진.jpg",
       "casualPhoto": "/media/student/강자신_일상사진.jpg",
       "sourcePhoto": "강자신.jpg"
-    },
-    {
-      "name": "이사원",
-      "team": "Energy Harvesting",
-      "englishName": "Li, Shiyuan",
-      "role": "master",
-      "cohort": "4기",
-      "department": "Dept. Electronic Eng.",
-      "email": "yolix@naver.com",
-      "research": "Optical Synapse",
-      "photo": "/media/student/이사원_증명사진.jpg",
-      "sourcePhoto": "이시원.jpg"
     },
     {
       "name": "오동훈",
